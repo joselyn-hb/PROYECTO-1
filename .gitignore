@@ -1,0 +1,27 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+#Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+#database
+*.sqlite3
+*.db
+
+#IDE
+.vscode/
+.idea/
+
+#Logs
+*.log
+
+.output/
+*.aux
+.ventana_login.exe  
